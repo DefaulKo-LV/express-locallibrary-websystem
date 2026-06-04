@@ -17,10 +17,10 @@ block content
           dd #{book.summary}
 
   else
-    p Do you really want to delete this Author?
+    p 本当にこの著者を削除しますか？
 
     form(method='POST')
       div.form-group
         input#authorid.form-control(type='hidden', name='authorid', value=author._id )
 
-      button.btn.btn-primary(type='submit') Delete
+      button.btn.btn-primary(type='submit') 削除
